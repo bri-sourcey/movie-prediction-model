@@ -12,7 +12,7 @@ The model only uses information known before a movie comes out, such as its dire
 Built with Python 3.15.
 
 ```bash
-git clone <repo URL>
+git clone <https://github.com/bri-sourcey/movie-prediction-model>
 cd movie-prediction-model
 python3 -m venv .venv
 source .venv/bin/activate
