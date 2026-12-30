@@ -3,7 +3,11 @@
 Can what's known before a release predict how audiences will rate the movie?
 
 ## Status
-In progress. The environment is set up, the data set has been chosen. Next, I am cleaning the data.
+In progress. The data is cleaned, leaving 96,309 feature films. Next, I'm exploring it.
+
+## Limitations
+- Little-known films usually have no Letterboxd rating, so the model only learns from films that got some attention.
+- Some TV series are listed as films, and shorter ones may still be in the data.
 
 ## How it works
 The model only uses information known before a movie comes out, such as its director and genre. After each movie comes out, I'll score the prediction against its actual rating.
